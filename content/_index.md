@@ -1,9 +1,9 @@
 ---
-title: Hugo Gallery Sex
+title: Hugo Gallery Gay
 description: An example site for hugo-theme-gallery. Images from Unsplash.
 #lastmod: 2023-07-05
 resources:
-  - src: martin-martz-wRuhOOaG-Z4-unsplash.jpg
+  - src: idk.jpg
     params:
       cover: true # cover of the home page is used for OpenGraph cards, etc.
 menus:

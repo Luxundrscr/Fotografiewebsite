@@ -1,7 +1,7 @@
 ---
 date: 2023-01-12
-title: Dogs
-categories: ["animals", "nature"]
+title: Shoot2
+categories: ["Cars", "Photoshoots"]
 resources:
   - src: milli-2l0CWTpcChI-unsplash.jpg
     params:

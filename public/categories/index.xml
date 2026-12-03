@@ -11,21 +11,31 @@
       <title>Cars</title>
       <link>http://localhost:1313/categories/cars/</link>
       <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/cars/</guid><description>&lt;no value&gt;</description></item>
+      <guid>http://localhost:1313/categories/cars/</guid><description>Hallo dit is een test.</description></item>
+    <item>
+      <title>Nature</title>
+      <link>http://localhost:1313/categories/nature/</link>
+      <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/nature/</guid><description>&lt;no value&gt;</description></item>
     <item>
       <title>Photoshoots</title>
       <link>http://localhost:1313/categories/photoshoots/</link>
       <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/categories/photoshoots/</guid><description>&lt;no value&gt;</description></item>
     <item>
+      <title>Travel</title>
+      <link>http://localhost:1313/categories/travel/</link>
+      <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/travel/</guid><description>&lt;no value&gt;</description></item>
+    <item>
       <title>Animals</title>
       <link>http://localhost:1313/categories/animals/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/categories/animals/</guid><description>Categories can also have custom titles and descriptions. The description of the Animals category lives in `content/categories/animals/_index.md`.</description></item>
     <item>
-      <title>Nature</title>
-      <link>http://localhost:1313/categories/nature/</link>
+      <title>Travelphotography</title>
+      <link>http://localhost:1313/categories/travelphotography/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/nature/</guid><description>&lt;no value&gt;</description></item>
+      <guid>http://localhost:1313/categories/travelphotography/</guid><description>&lt;no value&gt;</description></item>
   </channel>
 </rss>

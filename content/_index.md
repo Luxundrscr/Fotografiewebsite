@@ -1,6 +1,6 @@
 ---
-title: Hugo Gallery Gay
-description: An example site for hugo-theme-gallery. Images from Unsplash.
+title: Welcome to Luxundrscr_
+description: The vault of a hobby photographer from the Netherlands.
 #lastmod: 2023-07-05
 resources:
   - src: idk.jpg

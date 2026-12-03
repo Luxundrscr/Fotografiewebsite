@@ -1,6 +1,6 @@
 baseURL = 'https://luxundrscr.photography'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Luxundrscr_'
 theme = 'gallery'
 [caches]
   [caches.images]

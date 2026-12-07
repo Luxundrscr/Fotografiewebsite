@@ -1,5 +1,5 @@
 ---
-description: This is the "photoshoots" album. It has two sub-albums.
+description: Welcome to my collection of photoshoots I have done that I'm most proud of!
 keywords: [Photoshoot, Car]
 title: Photoshoots
 weight: 1

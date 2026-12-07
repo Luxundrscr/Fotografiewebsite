@@ -1,6 +1,6 @@
 ---
 date: 2023-01-12
-title: Couple Shoot Biesbosch
+title: Exploring the Biesbosch
 description: From the first meetup to an iconic couple of cars. Scroll down for the full story behind this shoot!
 sort_by: Name
 categories: ["Cars", "photoshoots"]

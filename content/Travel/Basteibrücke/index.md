@@ -1,12 +1,12 @@
 ---
 date: 2023-04-01
 title: Basteibrücke
-description: The remains of a once thriving castle
+description: The remains of a once thriving castle, Scroll down for the whole story behind this place.
 sort_by: Name
 categories: ["Travel", "Nature"]
 resources:
   - src: feature.jpg
-    title: Pravčická brána as seen through my lens :)
+    title: Overview of the remains of the Basteibrücke
     params:
       cover: true
       hidden: false

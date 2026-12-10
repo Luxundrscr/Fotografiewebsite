@@ -1,6 +1,6 @@
 ---
 date: 2023-04-01
-title: Pravčická brána
+title: Roadtrip pt.2 - Pravčická brána
 description: A trip to the majestic "Falcon's Nest."
 sort_by: Name
 categories: ["Travel", "Nature"]

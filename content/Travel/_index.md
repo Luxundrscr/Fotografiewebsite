@@ -1,5 +1,5 @@
 ---
-description: This is the "photoshoots" album. It has two sub-albums.
+description: Welcome to my travel experiences! From roadtrips to short visits.
 keywords: [Travel, Nature]
 title: Travel
 weight: 1

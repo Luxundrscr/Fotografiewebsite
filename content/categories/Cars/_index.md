@@ -1,4 +1,4 @@
 ---
 title: Cars
-description: Hallo dit is een test.
+description: Here you can find all albums that contain cars!
 ---

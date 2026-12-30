@@ -1,9 +1,9 @@
 ---
 date: 2023-01-12
-title: Shoot2
+title: Roadtrip pt.5 - Theth Valley, Albania
 categories: ["Travel", "Nature"]
 resources:
-  - src: milli-2l0CWTpcChI-unsplash.jpg
+  - src: _DSC9125-3.jpg
     params:
       cover: true
 ---

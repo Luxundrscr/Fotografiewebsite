@@ -1,6 +1,7 @@
 ---
 date: 2023-01-12
 title: Roadtrip pt.3 - Kreiskogel
+description: Zirbitzkogel's little brother. Scroll down for the full story behind my first ever hike.
 categories: ["Travel", "Nature"]
 resources:
   - src: _DSC8663.jpg

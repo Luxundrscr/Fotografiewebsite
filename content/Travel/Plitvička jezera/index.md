@@ -1,6 +1,7 @@
 ---
 date: 2023-01-12
 title: Roadtrip pt.4 - Nacionalni park Plitvička jezera
+description: A gem hidden between the lush green leaves. Scroll down to read about our experience at Plitvička jezera.
 categories: ["Travel", "Nature"]
 resources:
   - src: _DSC8924.jpg
